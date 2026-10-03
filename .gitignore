@@ -1,0 +1,25 @@
+# Zephyr and CMake build directories
+/build/
+/build-*/
+/clion-build/
+/cmake-build-*/
+
+# Local IDE settings
+/.idea/
+/.vscode/
+*.iml
+
+# Python environments and caches
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+
+# macOS metadata
+.DS_Store
+._*
+
+# Editor temporary files
+*~
+*.swp
+*.swo

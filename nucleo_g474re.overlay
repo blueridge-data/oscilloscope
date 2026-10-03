@@ -1,0 +1,20 @@
+/ {
+	zephyr,user {
+		io-channels = <&adc1 1>;   /* A0 / PA0 on many Nucleos */
+		/* add more channels if needed: <&adc1 1>, <&adc1 4>, ... */
+	};
+};
+
+&adc1 {
+	status = "okay";
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	channel@1 {
+		reg = <1>;
+		zephyr,gain = "ADC_GAIN_1";
+		zephyr,reference = "ADC_REF_INTERNAL";
+		zephyr,acquisition-time = <ADC_ACQ_TIME_DEFAULT>;
+		zephyr,resolution = <12>;
+	};
+};

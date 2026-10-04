@@ -1,8 +1,8 @@
 #ifndef SCOPE_CONFIG_H
 #define SCOPE_CONFIG_H
 
-/* 500 samples/s, with 510 ms between the oldest and newest points. */
-#define POINT_COUNT 256
+/* 500 samples/s: 501 points span exactly 1000 ms (500 intervals). */
+#define POINT_COUNT 501
 #define SAMPLE_PERIOD_MS 2
 #define DISPLAY_PERIOD_MS 50
 #define VOLTAGE_MAX_MV 3300

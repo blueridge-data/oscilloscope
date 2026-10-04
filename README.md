@@ -2,7 +2,7 @@
 
 Nucleo G474RE with the `adafruit_2_8_tft_touch_v2` display shield, using Zephyr 3.7 and LVGL 8.
 
-The first `zephyr,user` ADC channel in `nucleo_g474re.overlay` supplies a scrolling green voltage trace. The display shows 256 points sampled at a nominal 500 samples/second: 510 ms across the plot, or 51 ms per horizontal division. The vertical range is 0–3300 mV, with 1100 mV per division. The footer shows the latest voltage.
+The first `zephyr,user` ADC channel in `nucleo_g474re.overlay` supplies a scrolling green voltage trace. The display shows 501 points sampled at a nominal 500 samples/second: 1000 ms across the plot, or 100 ms per horizontal division. The vertical range is 0–3300 mV, with 1100 mV per division. The footer shows the latest voltage.
 
 Sampling runs in a timer-paced thread with higher priority than the display thread. Samples pass through a queue to the main thread, which alone calls LVGL. Drawing runs approximately every 50 ms plus rendering time. Missed timer deadlines and ADC failures retain their time slots. The trace holds the last voltage until the next measurement arrives, then connects the two measured endpoints with a straight line across those slots. The readout remains the latest measured voltage. A full queue resets the history.
 

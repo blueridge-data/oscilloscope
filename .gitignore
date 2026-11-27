@@ -9,6 +9,10 @@
 /.vscode/
 *.iml
 
+# clangd index and compilation database (copied or symlinked from a build dir)
+/.cache/
+/compile_commands.json
+
 # Python environments and caches
 /.venv/
 /venv/
